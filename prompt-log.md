@@ -275,3 +275,44 @@ Full crew execution log, including all agent actions, tool calls, and the final 
 
 这些都不是冗余代码，而是提升质量和可用性的内容。如果删减会降低输出效果且需要重新跑结果，建议保持现状。
 
+---
+
+## 2026-03-27 17:05 (HKT)
+
+### User:
+
+你能不能帮我上传到github上，/Users/haiwenbao/Documents/IIMT3688/Githubguide.pdf 这里有指南
+
+### Assistant:
+
+阅读了 GitHub Guide PDF，了解了上传流程。检查发现你的电脑已安装 `gh` CLI 但未登录。
+
+提供了两种上传方式：
+1. 命令行上传（推荐）— 需要先 `gh auth login`
+2. 浏览器手动上传
+
+询问用户偏好的方式。
+
+---
+
+## 2026-03-27 17:10 (HKT)
+
+### User:
+
+我登录好了，别忘了记录prompt
+
+### Assistant:
+
+确认 GitHub CLI 已登录账号 `hjjbh1314`。
+
+执行了以下步骤：
+1. `git init` — 初始化 Git 仓库
+2. `git add` — 暂存 6 个文件（crew.py, output.txt, README.md, prompt-log.md, requirements.txt, .gitignore）
+3. 确认敏感文件未被暂存（.env, report_*.md, CHECKLIST.md, PDF 均被排除）
+4. `git commit` — 提交代码
+5. `gh repo create Haiwen_Bao-Week8-crewai_basics --public` — 创建公开仓库并推送
+
+✅ 成功上传到 GitHub！
+仓库地址：https://github.com/hjjbh1314/Haiwen_Bao-Week8-crewai_basics
+
+提交到 Moodle 时使用此 HTTPS 链接：`https://github.com/hjjbh1314/Haiwen_Bao-Week8-crewai_basics`
