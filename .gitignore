@@ -1,0 +1,32 @@
+# Environment variables (API keys)
+.env
+
+# Auto-generated reports
+report_*.md
+
+# Local-only checklist (not for submission)
+CHECKLIST.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
