@@ -12,18 +12,19 @@ The script supports **custom topics via command-line arguments** (`python crew.p
    ```bash
    pip install -r requirements.txt
    ```
-2. **Configure API Key:**
-   Create a `.env` file in the root directory (you can copy `.env.example` if available) and add your DeepSeek API key:
-   ```env
-   DEEPSEEK_API_KEY=sk-your_actual_api_key_here
+2. **Configure API Key and Execute:**
+
+   You can run the script by exporting the DeepSeek API key directly in your terminal:
+   ```bash
+   export DEEPSEEK_API_KEY=your_key_here
+   python crew.py
    ```
-   *Note: The script features built-in environment validation and will clearly prompt you if the key is missing or invalid.*
-3. **Execute:**
+   
+   Or via a `.env` file (see `.env.example` in this repo for the expected variable names):
    ```bash
    python crew.py
-   # Or with a custom topic:
-   # python crew.py "Your custom business analysis topic"
    ```
+   *(Optional) You can pass a custom topic: `python crew.py "Your custom topic"`*
 
 ## How the 3 Agents Work Together
 

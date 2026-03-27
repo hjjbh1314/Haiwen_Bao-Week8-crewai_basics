@@ -335,3 +335,26 @@ Full crew execution log, including all agent actions, tool calls, and the final 
 这段对话也已经同步记录到了 `prompt-log.md` 中。
 
 随后，我帮你将修改后的 `README.md` 和 `prompt-log.md` 进行了 git 提交，并推送到了 GitHub 仓库。你可以再次刷新刚才的 GitHub 链接确认最新的修改！
+
+---
+
+## 2026-03-27 20:39 (HKT)
+
+### User:
+
+bash
+  export DEEPSEEK_API_KEY=your_key_here
+  python demo.py
+Or via a .env file , in which case include a .env.example file in your repo showing the expected variable name.  上一次作业是这么要求的，我感觉要不保持一致吧，另外不要忘记更新prompt，然后更新到github里边
+
+### Assistant:
+
+没问题，保持一致是个好主意！我已经按照上次作业的格式进行了调整：
+
+1. **创建了 `.env.example` 文件**，里面包含了 `DEEPSEEK_API_KEY=sk-your_actual_api_key_here` 等变量占位符。
+2. **更新了 `README.md`** 的 "How to Run" 章节，现在直接显示了两种运行方式：
+   - 直接 export 环境变量并运行
+   - 或者使用 `.env` 文件运行
+
+这段对话也已经追加到了 `prompt-log.md` 中。
+同时，我也已经把这些改动（新建的 `.env.example` 和更新的文档）提交并推送到了 GitHub！
