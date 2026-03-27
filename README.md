@@ -6,6 +6,25 @@ This project addresses a common strategic challenge for Hong Kong-based direct-t
 
 The script supports **custom topics via command-line arguments** (`python crew.py "Your topic"`), includes comprehensive **error handling** with actionable troubleshooting, and **auto-saves** the final report to a timestamped Markdown file.
 
+## How to Run
+
+1. **Install Dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. **Configure API Key:**
+   Create a `.env` file in the root directory (you can copy `.env.example` if available) and add your DeepSeek API key:
+   ```env
+   DEEPSEEK_API_KEY=sk-your_actual_api_key_here
+   ```
+   *Note: The script features built-in environment validation and will clearly prompt you if the key is missing or invalid.*
+3. **Execute:**
+   ```bash
+   python crew.py
+   # Or with a custom topic:
+   # python crew.py "Your custom business analysis topic"
+   ```
+
 ## How the 3 Agents Work Together
 
 The crew follows a sequential, consulting-style workflow. **Agent 1 (Senior Market Research Analyst)** conducts comprehensive market research across the top 5 SEA markets, analyzing market sizes, platform landscapes, consumer behavior, and regulatory environments. This research output is then passed as context to **Agent 2 (Market Entry Strategy Analyst)**, who applies structured analytical frameworks — SWOT analysis, country prioritization matrices, and competitive positioning — to transform raw data into strategic recommendations. Finally, **Agent 3 (Executive Strategy Report Writer)** receives both the research and analysis, synthesizing everything into a polished, C-suite-ready strategy report with an executive summary, phased implementation roadmap, KPIs, and risk mitigation plans.

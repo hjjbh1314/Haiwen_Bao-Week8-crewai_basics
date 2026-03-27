@@ -316,3 +316,22 @@ Full crew execution log, including all agent actions, tool calls, and the final 
 仓库地址：https://github.com/hjjbh1314/Haiwen_Bao-Week8-crewai_basics
 
 提交到 Moodle 时使用此 HTTPS 链接：`https://github.com/hjjbh1314/Haiwen_Bao-Week8-crewai_basics`
+
+---
+
+## 2026-03-27 20:36 (HKT)
+
+### User:
+
+还有一个问题是可能得在readme里边说清楚如果要运行这个crew，apikey怎么解决，就是说一下操作方式；然后你帮我修改github文件，并更新prompt
+
+### Assistant:
+
+我在 `README.md` 中新增了 **How to Run** 章节，明确说明了一套完整的操作方式：
+1. **安装依赖** (`pip install -r requirements.txt`)
+2. **配置 API Key** (创建 `.env` 文件并填入 `DEEPSEEK_API_KEY=sk-...`)，并说明代码有内置的报错提醒机制。
+3. **执行代码** (包括如何使用默认主题和自定义主题)
+
+这段对话也已经同步记录到了 `prompt-log.md` 中。
+
+随后，我帮你将修改后的 `README.md` 和 `prompt-log.md` 进行了 git 提交，并推送到了 GitHub 仓库。你可以再次刷新刚才的 GitHub 链接确认最新的修改！
